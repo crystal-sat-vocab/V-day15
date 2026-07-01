@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Noto Sans SC",sans-serif;background:#f7f2ea;color:#27211d;line-height:1.65}.hero{display:flex;gap:24px;justify-content:space-between;align-items:center;padding:42px 6vw;background:linear-gradient(135deg,#3d3028,#8b6f57);color:#fff}.eyebrow{text-transform:uppercase;letter-spacing:.12em;opacity:.82}.hero h1{margin:.1em 0;font-size:clamp(32px,5vw,58px)}.hero h1 span{font-size:.55em;background:#f8d37b;color:#3d3028;padding:4px 12px;border-radius:99px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;max-width:330px}.nav{position:sticky;top:0;z-index:10;display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 6vw;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 5px 18px rgba(0,0,0,.08)}.nav a{color:#5b4030;text-decoration:none;font-weight:700}.nav button,.hero button,button.speak{border:0;border-radius:999px;padding:10px 16px;font-weight:800;background:#f1c15d;color:#2d241f;cursor:pointer}button.small{font-size:13px;padding:7px 10px}main{padding:24px 6vw 60px;max-width:1320px;margin:auto}.panel,.card{background:white;border-radius:24px;padding:24px;margin:22px 0;box-shadow:0 12px 30px rgba(72,50,33,.08);border:1px solid #eadfcc}.bank{font-size:14px;color:#5c514a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:18px}.word-top{display:flex;align-items:center;gap:10px}.word-top h3{margin:0;font-size:27px;color:#513421}.num{background:#3d3028;color:#fff;border-radius:12px;padding:6px 9px;font-weight:900}.ipa{font-size:17px;color:#6b4e38}.pill{display:inline-block;margin-left:5px;padding:2px 9px;border-radius:99px;background:#efe2d0;color:#513421;font-size:12px;font-weight:800}.soft{background:#f8efd6}.distinguish{background:#fff8e7;border-left:4px solid #f1c15d;padding:10px 12px;border-radius:10px}details{margin-top:10px}summary{cursor:pointer;font-weight:800;color:#6d4427}.question{border-top:1px dashed #dac9b4;padding:14px 0}.question ol{margin-top:6px}.answer p{display:inline-block;background:#e9f7e6;border:1px solid #bcd8b6;border-radius:12px;padding:8px 12px;font-weight:800}.reader{background:#f8f3ea;padding:18px;border-radius:18px;border:1px solid #eadfcc}.reader p{font-size:18px}footer{text-align:center;padding:26px;color:#72645a}@media print{.nav,.hero-actions,button{display:none}.hero{color:#111;background:#fff;padding:20px}.panel,.card{box-shadow:none;break-inside:avoid}body{background:#fff}}
+.review{width:100%;border-collapse:collapse;background:#fff}.review th,.review td{border:1px solid #eadfcc;padding:14px;min-height:46px;text-align:left}.review th{background:#f8efd6;color:#513421}
+
+
+/* Day 15 V7 刷题留痕样式 */
+.practice-control{border:2px solid #f1c15d;background:linear-gradient(180deg,#fff,#fff8e8)}
+.practice-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.practice-actions select{border:1px solid #d9bea0;border-radius:999px;padding:10px 14px;background:#fff;font-weight:700;color:#513421}
+.save-status{font-size:13px;color:#78695e;background:#f8efd6;border-radius:999px;padding:8px 12px}
+.nav button.danger,#resetPractice{background:#8b3f35;color:#fff}
+.choice-list{list-style:none;padding-left:0;display:grid;gap:10px;margin:10px 0}
+.choice-btn{width:100%;display:flex;gap:10px;align-items:center;text-align:left;border:1px solid #e2d0bb;border-radius:16px;background:#fffdf8;color:#2d241f;padding:12px 14px;cursor:pointer;font-weight:700;transition:.16s ease;box-shadow:0 3px 10px rgba(72,50,33,.04)}
+.choice-btn:hover{transform:translateY(-1px);border-color:#f1c15d;background:#fff8e7}
+.choice-letter{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:#efe2d0;color:#513421;font-weight:900}
+.choice-btn.selected{border-color:#467ec7;background:#eef6ff}
+.choice-btn.selected .choice-letter{background:#467ec7;color:white}
+.choice-btn.correct{border-color:#48a65b;background:#edf8ef}
+.choice-btn.correct .choice-letter{background:#48a65b;color:white}
+.choice-btn.wrong{border-color:#c94c40;background:#fff0ee}
+.choice-btn.wrong .choice-letter{background:#c94c40;color:white}
+.practice-input-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.practice-input{min-width:min(420px,100%);flex:1;border:1px solid #d9bea0;border-radius:14px;padding:12px 14px;font-size:16px;background:#fffdf8}
+.practice-input:focus{outline:3px solid rgba(241,193,93,.28);border-color:#d89e36}
+.practice-input.correct{border-color:#48a65b;background:#edf8ef}
+.practice-input.wrong{border-color:#c94c40;background:#fff0ee}
+.check-one,#checkAllBtn{border:0;border-radius:999px;padding:10px 16px;font-weight:800;background:#5b4030;color:#fff;cursor:pointer}
+.practice-feedback{font-size:14px;color:#78695e;font-weight:700}
+.practice-feedback.ok{color:#2d7d3f}.practice-feedback.no{color:#a13b32}
+.hidden-section{display:none!important}
+@media print{.practice-control,.practice-input-row,.practice-feedback{display:none!important}.choice-btn{border:0;box-shadow:none;background:transparent;padding:2px}}
